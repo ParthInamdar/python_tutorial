@@ -1,0 +1,2 @@
+2026-02-18 21:10:00 | Deposit | Amount: 20000.0 | Balance: 20000.0
+2026-02-18 21:10:44 | Deposit | Amount: 11.0 | Balance: 11.0
